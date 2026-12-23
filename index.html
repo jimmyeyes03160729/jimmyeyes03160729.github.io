@@ -81,7 +81,9 @@ section{padding:36px 0 8px}
 .btn.dark{background:#111827}
 .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
 .spec{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:.86rem;background:var(--surface2);border-radius:12px;padding:12px 14px}
-.spec b{color:var(--ink)} .spec span{color:var(--muted)}
+.spec b{color:var(--ink)}
+.status-line{font-size:.88rem;font-weight:700;color:var(--teal);background:var(--surface2);border-radius:10px;padding:8px 12px}
+.status-line a{font-weight:800} .spec span{color:var(--muted)}
 /* Featured wide card */
 .wide{grid-column:1/-1}
 @media(min-width:721px){ .wide{flex-direction:row} .wide img.cover{width:46%;height:auto;min-height:300px} .wide .cover-panel{width:46%;flex:0 0 46%;min-height:300px} }
@@ -218,6 +220,7 @@ section{padding:44px 0 10px}
     <button class="fbtn" data-filter="dev">🎮 開發中</button>
     <button class="fbtn" data-filter="tool">🧰 工具與研究</button>
     <a class="fbtn" href="#easystock" style="text-decoration:none;display:inline-flex;align-items:center">📊 EasyStock 研究</a>
+    <a class="fbtn" href="/progress/" style="text-decoration:none;display:inline-flex;align-items:center">📈 開發進度</a>
     <a class="fbtn" href="#log" style="text-decoration:none;display:inline-flex;align-items:center">🗓️ 開發日誌</a>
   </div>
 </nav>
@@ -233,6 +236,7 @@ section{padding:44px 0 10px}
         <div class="card-body">
           <div class="tags"><span class="tag live">● 已上架</span><span class="tag">卡牌</span><span class="tag">修仙</span><span class="tag">iOS</span></div>
           <h3>摸魚修仙傳 <small>MOYU XIANXIA</small></h3>
+          <p class="status-line">📈 進度：1.4.1 已上架，1.4.2 送審中（四位人物三幕支線）· <a href="/progress/">詳細進度</a></p>
           <p>在青雲宗裡一邊摸魚、一邊修仙的卡牌遊戲。四篇章劇情、NPC 人際關係會影響你的修行路：跟誰結交、得罪了誰，結局都不一樣。2026-12-09 登上台灣付費卡牌榜第 2 名（第 1 名是 Balatro）。2026-12-14 上架的 v1.2.0 是美術大更新：主角四階與 42 隻敵人全數精緻重繪，戰鬥加入待機、攻擊、受擊、斬殺動畫，小怪打輸還會求饒；97 張場景背景重繪並加入微動畫。2026-12-18 上架的 v1.3.0 新增八種語言：日文、韓文、西班牙文、葡萄牙文、德文、法文、俄文、印尼文。2026-12-23 上架的 v1.4.1 是宗門大改：全系統換上新水墨畫風，新增七城街道與沉鐘水府，並加入好玩化調整、第二幕開始難度提升與平衡調整、點卡動畫與 iCloud 修復。</p>
           <div class="spec">
             <span>版本</span><b>v1.4.1（2026-12-23 上架 App Store 台灣區）</b>
@@ -279,6 +283,7 @@ section{padding:44px 0 10px}
         <div class="card-body">
           <div class="tags"><span class="tag dev">● 開發中</span><span class="tag">查案推理</span><span class="tag">錦衣衛</span><span class="tag">iOS</span></div>
           <h3>摸魚僅1位</h3>
+          <p class="status-line">📈 進度：TestFlight build 16 內部測試，四卷開頭影片已進遊戲 · <a href="/progress/">詳細進度</a></p>
           <p>北鎮撫司僅存一位、只想準時下班的摸魚錦衣衛。卷壹萬曆十案、卷貳天啟已進遊戲，每案三個疑點：進房間左右拖著找線索、點東西問人、動手解謎、填空格推理，最後拍桌對質——還要趕在六刻下班倒數前結案。四卷各有一支開頭影片（萬曆／天啟／正統／洪武，音樂＋字幕），進第一案前先播、可跳過。</p>
           <div class="spec">
             <span>狀態</span><b>TestFlight 內部測試中（build 16），尚未上架</b>
@@ -292,9 +297,10 @@ section{padding:44px 0 10px}
         <div class="card-body">
           <div class="tags"><span class="tag dev">● 開發中</span><span class="tag">骨骰 Roguelike</span><span class="tag">暗黑地牢</span></div>
           <h3>孤燈骨骰</h3>
+          <p class="status-line">📈 進度：第 61 版開發迭代中，尚未上架 · <a href="/progress/">詳細進度</a></p>
           <p>一個人、一盞燈、三顆用自己遺骨做的骰子。單人直式暗黑地牢求生 × 卡牌骨骰 Roguelike：沒有能量條，每回合擲出的 3 顆符文骨骰就是全部行動資源——高點打暴力輸出與重盾，擲到 1 點反而觸發閃避、抽牌、翻面與真傷，把最衰的點數變成爽點。推門要燒火把與乾糧，火把越暗敵人越痛、掉落越好；死了在入口醒來，商人和獄卒卻記得你。</p>
           <div class="spec">
-            <span>狀態</span><b>開發迭代中（第 49 版），尚未上架</b>
+            <span>狀態</span><b>開發迭代中（第 61 版），尚未上架</b>
             <span>形式</span><b>單人直式 9:16・一局約 15～25 分鐘・3 層 × 7 門</b>
             <span>核心</span><b>卡牌定基礎、骨骰定槓桿；1 點不是懲罰，是核心爽點</b>
           </div>
@@ -305,6 +311,7 @@ section{padding:44px 0 10px}
         <div class="card-body">
           <div class="tags"><span class="tag dev">● 開發中</span><span class="tag">暫名</span><span class="tag">卡牌合成</span><span class="tag">回合戰棋</span><span class="tag">iOS</span></div>
           <h3>湊一招 <small>暫名</small></h3>
+          <p class="status-line">📈 進度：TestFlight build 2 處理中，修進小鎮閃退 · <a href="/progress/">詳細進度</a></p>
           <p>四個人湊一招。劍士、盾手、法師、補師組隊打格子戰棋，招式不是抽到什麼打什麼：把牌拖到同名牌合成升級、拖到隊友遞牌讓他下次出牌合成、元素牌灌進法杖——兩層、三層合成都有全螢幕演出，配方圖鑑慢慢湊齊。劇情模式九場戰鬥逐場開放隊伍與牌組，另有半橋鎮與大地圖探索。</p>
           <div class="spec">
             <span>狀態</span><b>TestFlight 內部測試中（0.1.0），尚未上架</b>
